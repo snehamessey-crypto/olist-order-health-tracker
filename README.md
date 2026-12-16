@@ -75,14 +75,16 @@ I reconciled every dashboard number against SQL. One difference turned up: Power
 
 ## Repository structure
 
+```text
 olist-order-health-tracker/
 ├── sql/
-│   ├── 01_create_tables_and_load.sql
-│   ├── 02_data_quality_checks.sql
-│   ├── 03_create_views.sql
-│   └── 04_business_questions.sql
-├── powerbi/
-│   └── Overview.pbix
-|   └── Customer_Experience.pbix
-|   └── About.pbix
+│   └── create_tables_and_load.sql
+|   └── data_quality_checks.sql
+|   └── create_views.sql
+|   └── business_questions.sql
+├── Powerbi/
+│   └── Page1_Overview.pbix
+|   └── Page2_Customer_Experience.pbix
+|   └── Page3_About.pbix
 ├── images/
+└── README.md
