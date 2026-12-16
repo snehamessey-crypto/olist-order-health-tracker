@@ -6,6 +6,8 @@ An end-to-end analysis of 99,441 orders from the Olist Brazilian e-commerce mark
 
 ![Overview dashboard](Page1_Overview.png)
 ![Customer Experience dashboard](Page2_Customer_Experience.png)
+![About dashboard](Page3_About.png)
+
 
 ## Key findings
 
@@ -83,8 +85,9 @@ olist-order-health-tracker/
 |   └── create_views.sql
 |   └── business_questions.sql
 ├── Powerbi/
-│   └── Page1_Overview.pbix
-|   └── Page2_Customer_Experience.pbix
-|   └── Page3_About.pbix
+│   └── olist_order_health.pbix
 ├── images/
+|   └── Page1_Overview.png
+|   └── Page2_Customer_Experience.png
+|   └── Page3_About.png
 └── README.md
