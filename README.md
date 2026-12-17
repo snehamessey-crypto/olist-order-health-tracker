@@ -4,9 +4,9 @@
 
 An end-to-end analysis of 99,441 orders from the Olist Brazilian e-commerce marketplace, built with **MySQL** (cleaning, modelling, business queries) and **Power BI** (2-page dashboard + documentation page). No statistical modelling is used: every number comes from counting, joining and grouping.
 
-![Overview dashboard](images/Page1_Overview.png)
-![Customer Experience dashboard](images/Page2_Customer_Experience.png)
-![About dashboard](images/Page3_About.png)
+![Overview dashboard](Images/Page1_Overview.png)
+![Customer Experience dashboard](Images/Page2_Customer_Experience.png)
+![About dashboard](Images/Page3_About.png)
 
 
 ## Key findings
